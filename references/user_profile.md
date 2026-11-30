@@ -1,6 +1,6 @@
 # User Visual Profile (Saved on First Run)
 
-This file stores your reusable brand theme, watermark guardrails, and font directory for `linkedin-visual-studio`. If any `{{...}}` placeholder remains below, run the 3-question First-Run Onboarding in `SKILL.md` once and replace every placeholder with the user's answers.
+This file stores your reusable brand theme, watermark guardrails, and font preferences for `linkedin-visual-studio`. If any `{{...}}` placeholder remains below, run the 3-question First-Run Onboarding in `SKILL.md` once and replace every placeholder with the user's answers.
 
 ## Brand Theme
 
@@ -13,10 +13,10 @@ This file stores your reusable brand theme, watermark guardrails, and font direc
 
 - **Banned Personal Watermark Terms**: `{{BANNED_PERSONAL_WATERMARK_TERMS}}`
 
-Pass each comma-separated term above (unless set to `none`) as a repeatable `--ban-term "<term>"` flag when invoking `scripts/render_vector_carousel.py`.
+Scan every slide/card text field against each comma-separated term above (unless set to `none`) before emitting HTML, SVG, or image outputs.
 
 ## Typography
 
-- **Custom Font Directory**: `{{CUSTOM_FONT_DIR}}`
+- **Preferred Display/Label/Body Fonts (or "use default Google Fonts")**: `{{CUSTOM_FONT_DIR}}`
 
-When set to a local directory containing `.ttf`/`.otf` brand fonts, pass `--font-dir "<path>" --strict-fonts` for exact locked-brand exports. When set to `use system fallback drafts`, omit `--strict-fonts` and label deliverables as approximate system-font drafts.
+When set to `use default Google Fonts`, load `Lilita One`, `Barlow Condensed`, and `Inter` in HTML/CSS artboards (with clean system sans-serif fallbacks). When custom font families are specified, apply those font names first in the CSS/SVG `font-family` stack.
